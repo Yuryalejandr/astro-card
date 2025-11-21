@@ -1,0 +1,19 @@
+    /*solo se puede poner aqui sintaxis css
+    estilos para el input text
+    selector de etiqueta:
+    estilos aplicables a toda etiqueta  señalada por el selector */
+    input{
+        display:block;
+        background-color:rgb(236, 230, 236);
+        border-color:rgb(144, 32, 172);
+        border-width: 1px;
+        border-style:groove;
+        border-radius: 5px;
+        margin-left:20px;
+        width: 87%;
+    }
+    label{
+        display:block;
+        margin:40px 0px 10px 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }

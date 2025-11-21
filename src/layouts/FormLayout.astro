@@ -1,0 +1,24 @@
+---
+import "./FormLayout.css";
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="titulo">Formulario de registro</h1>
+    <div class="form">
+        <slot name="subtitulo"/>
+        <slot name="caja-texto-nombre"/>
+        <slot name="caja-texto-apellido"/>
+        <slot name="caja-texto-email"/>
+        <slot name="grupo-radio"/>
+        <slot name="caja-texto-numero-documento"/>
+        <slot name="boton-envio" />
+    </div>
+</body>
+</html>
+
